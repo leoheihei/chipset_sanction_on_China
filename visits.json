@@ -1,4 +1,11 @@
 {
   "updated": "2026-12-05",
-  "daily": []
+  "daily": [
+    {
+      "date": "2026-12-05",
+      "page_pv": 0,
+      "site_pv": 820,
+      "site_uv": 212
+    }
+  ]
 }
