@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "daily": [
     {
       "date": "2026-12-05",
       "page_pv": 0,
       "site_pv": 820,
+      "site_uv": 212
+    },
+    {
+      "date": "2026-12-06",
+      "page_pv": 10,
+      "site_pv": 830,
       "site_uv": 212
     }
   ]
